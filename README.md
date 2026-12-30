@@ -49,3 +49,5 @@ I use all of them. Each comes with its test and with a list of deliberate mistak
 This is one house, not a product. The notes say which versions I saw something on, and newer ones may behave differently. Read a script before you run it as root, and try its dry run first where it has one.
 
 Names and addresses are made up.
+
+MIT license.
