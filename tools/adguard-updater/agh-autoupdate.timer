@@ -1,0 +1,13 @@
+# Weekly. The installer writes OnCalendar, in the machine's own time zone. Give every server a day of its own, and the one
+# you'd miss most the longest SOAK_DAYS, so a bad release meets another one first. A missed run isn't made up for
+# (Persistent=false): an update right after a boot would add a second gap to the boot's
+[Unit]
+Description=AdGuard Home update, weekly
+
+[Timer]
+OnCalendar=Tue *-*-* 11:20:00
+Persistent=false
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

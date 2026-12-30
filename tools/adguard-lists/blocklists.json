@@ -1,0 +1,24 @@
+{
+  "about": "One DNS filtering for every AdGuard Home, put in place by agh_lists.py. The lists come from AdGuard's HostlistsRegistry, which checks them and rewrites them for AdGuard Home. Two I leave out on purpose: AdGuard's DNS Popup Hosts filter (filter_59: every rule sends the name to AdGuard's public block page, so blocked pop-ups would reach a server of theirs) and HaGeZi's list against VPNs and encrypted DNS (filter_52: it blocks tailscale.com). Only name, url and rule are read. 'why' is for people.",
+  "filters_update_interval": 12,
+  "blocklists": [
+    {"name": "AdGuard DNS filter", "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt",
+     "why": "AdGuard's own list, with fixes for what the big lists break"},
+    {"name": "HaGeZi's Pro Blocklist", "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_48.txt",
+     "why": "the main list: ads, tracking, telemetry, phishing, malware, fake shops"},
+    {"name": "HaGeZi's Threat Intelligence Feeds", "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_44.txt",
+     "why": "malware and phishing from many feeds. The largest one here"},
+    {"name": "Malicious URL Blocklist (URLHaus)", "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_11.txt",
+     "why": "hosts that serve malware right now, from abuse.ch"},
+    {"name": "Perflyst and Dandelion Sprout's Smart-TV Blocklist", "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_7.txt",
+     "why": "ads and telemetry of smart TVs"}
+  ],
+  "allowlists": [
+    {"name": "HaGeZi's Allowlist Referral", "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_45.txt",
+     "why": "links in mails and shop ads work when somebody clicks one on purpose"}
+  ],
+  "user_rules": [
+    {"rule": "@@||api.telegram.org^", "why": "my alerts go through it"},
+    {"rule": "@@||t.co^$important", "why": "links shared from X open"}
+  ]
+}

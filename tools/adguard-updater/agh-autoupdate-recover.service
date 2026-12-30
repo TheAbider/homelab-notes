@@ -1,0 +1,20 @@
+# After a boot, only when an AdGuard Home update stopped in the middle of its swap (a power cut, a shutdown, a kill):
+# `agh-autoupdate --recover` checks the server against the answers saved before the swap and puts the old version back
+# if it doesn't pass
+[Unit]
+Description=AdGuard Home update: the check after a stopped swap
+ConditionPathExists=/var/lib/agh-autoupdate/swapping
+After=AdGuardHome.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/agh-autoupdate --recover
+TimeoutStartSec=15min
+PrivateTmp=yes
+ProtectSystem=full
+ProtectHome=read-only
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

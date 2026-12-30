@@ -1,0 +1,11 @@
+{
+  "name": "outside-watcher",
+  "main": "worker.js",
+  "compatibility_date": "2026-10-01",
+  "triggers": { "crons": ["*/5 * * * *"] },
+  "kv_namespaces": [{ "binding": "STATE", "id": "<the ID that 'wrangler kv namespace create' prints>" }],
+  // Where the senders check in. A route on a name your wildcard certificate covers keeps the name out of the public
+  // certificate logs. A custom domain doesn't. The name needs a proxied DNS record.
+  "routes": [{ "pattern": "beat.example.com/*", "zone_name": "example.com" }],
+  "workers_dev": false
+}

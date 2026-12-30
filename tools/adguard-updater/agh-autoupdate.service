@@ -1,0 +1,24 @@
+# AdGuard Home update: the latest stable release, verified, with a way back. Settings in /etc/default/agh-autoupdate.
+# Started by agh-autoupdate.timer.
+# No ordering against AdGuardHome.service: the script stops and starts it, and with After= a `systemctl stop` of this
+# unit would hold AdGuard Home's start until this unit had stopped
+[Unit]
+Description=AdGuard Home update (verified, with rollback)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/agh-autoupdate
+# The downloads may take most of an hour with retries; the script refuses to start a swap after an hour, so the swap
+# and the way back always have time left
+TimeoutStartSec=2h
+# A stop request during the swap is waited out (the script finishes the swap or the way back): give it room
+TimeoutStopSec=6min
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+PrivateTmp=yes
+ProtectSystem=full
+ProtectHome=read-only
+NoNewPrivileges=yes
