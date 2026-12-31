@@ -11,6 +11,7 @@ matching), for dig (answers 0.0.0.0 for a blocked name, an address for a known o
 Each case can make the fake server skip a download, ignore a list, the allowlist or the custom rules, stop answering,
 or have the YAML changed under the tool. One line per check; exits 0 only when every check passes.
 """
+import fcntl
 import json
 import os
 import re
@@ -39,6 +40,7 @@ def ok(name, cond):
 
 
 A, B, C, R = ('https://lists.test/a.txt', 'https://lists.test/b.txt', 'https://lists.test/c.txt', 'https://lists.test/referral.txt')
+TW = 'https://lists.test/twin.txt'       # all of it is on list A or B, too
 DR = 'https://lists.test/rewrites.txt'   # every rule carries a modifier, as AdGuard's DNS Popup Hosts filter does
 OLD1, OLDW = 'https://old.test/one.txt', 'https://old.test/allow.txt'
 FIXTURES = {
@@ -49,6 +51,7 @@ FIXTURES = {
     C: '! Title: list C\n||c-only.test^\n||bank.test^\n||ref-allowed.test^\n||local-only.test^\n',
     R: '! Title: referral\n@@||ref-allowed.test^\n@@||*-go.wild.test^\n',
     DR: '! Title: rewrites\n||popup-one.test^$dnsrewrite=ad-block.example\n||popup-two.test^$dnsrewrite=ad-block.example\n',
+    TW: '! Title: twin\n||b-only.test^\n||sub.a-only1.test^\n',
     OLD1: '||old-only.test^\n||shared1.test^\n',
     OLDW: '@@||old-allowed.test^\n',
 }
@@ -147,6 +150,13 @@ if a[0] == 'is-active':
     sys.exit(0 if rd('svc') == 'active' else 3)
 if a[0] == 'stop':
     open(p('svc'), 'w').write('inactive')
+    if os.path.exists(os.environ['AGH_LOCK']):
+        import fcntl
+        try:
+            fcntl.flock(open(os.environ['AGH_LOCK']), fcntl.LOCK_EX | fcntl.LOCK_NB)
+            open(p('calls'), 'a').write('the updater could start now\n')
+        except OSError:
+            open(p('calls'), 'a').write('the updater is locked out\n')
     sys.exit(0)
 if a[0] != 'start':
     sys.exit(0)
@@ -223,12 +233,13 @@ exit 0
 
 
 class Case:
-    def __init__(self, yaml=YAML, sett=None, ignore=(), no_download=(), empty_download=(), flags=(), listen='10.0.0.53',
+    def __init__(self, yaml=YAML, sett=None, ignore=(), no_download=(), empty_download=(), flags=(), listen='10.0.0.53', updater=True,
                  local='# this host only\n\n@@||local-only.test^\n@@||bank.test^\n'):
         self.root = tempfile.mkdtemp(prefix='aghlists-')
         r = self.root
         self.bin, self.st, self.data, self.state = (os.path.join(r, x) for x in ('bin', 'fake', 'data', 'state'))
-        for d in (self.bin, self.st, os.path.join(self.data, 'filters')):
+        self.lock = os.path.join(r, 'updater', 'lock')
+        for d in (self.bin, self.st, os.path.join(self.data, 'filters'), *([os.path.dirname(self.lock)] if updater else [])):
             os.makedirs(d)
         for n, body in (('systemctl', SYSTEMCTL), ('dig', DIG), ('AdGuardHome', CHECKCONFIG),
                         ('logger', '#!/bin/sh\necho "logger $*" >> "$FAKE_STATE/calls"\n')):
@@ -246,7 +257,8 @@ class Case:
             self.write(os.path.join(self.data, 'filters', f), 'x' * 1000, 0o644)
         self.env = {**os.environ, 'PATH': self.bin + ':' + os.environ['PATH'], 'FAKE_STATE': self.st, 'AGH_YAML': self.yaml,
                     'AGH_DATA': self.data, 'AGH_BIN': os.path.join(self.bin, 'AdGuardHome'), 'AGH_STATE': self.state,
-                    'LIST_WAIT': '2', 'DNS_WAIT': '2', 'AGH_TEST': '1', 'AGH_LOCAL': os.path.join(r, 'agh-local-rules')}
+                    'LIST_WAIT': '2', 'DNS_WAIT': '2', 'AGH_TEST': '1', 'AGH_LOCAL': os.path.join(r, 'agh-local-rules'),
+                    'AGH_LOCK': self.lock}
         subprocess.run([os.path.join(self.bin, 'systemctl'), 'start', 'AdGuardHome'], env=self.env, check=True)   # the host as it is
         self.write(os.path.join(self.st, 'ignore'), json.dumps(list(ignore)), 0o644)
         self.write(os.path.join(self.st, 'no_download'), json.dumps(list(no_download)), 0o644)
@@ -361,6 +373,7 @@ ok("apply: no canary another list covers through a parent, none an exception all
 ok('apply: the allowlist and the custom rules are tested', c.has('dig +time=2 +tries=1 @10.0.0.53 ref-allowed.test')
    and c.has('dig +time=2 +tries=1 @10.0.0.53 bank.test') and c.has('dig +time=2 +tries=1 @10.0.0.53 messenger.test'))
 ok('apply: a $client rule is not tested from the server itself', not c.has('dig +time=2 +tries=1 @10.0.0.53 metrics.test'))
+ok('apply: the updater is locked out while AdGuard Home is stopped', 'the updater is locked out' in c.calls and 'the updater could start now' not in c.calls)
 ok('apply: syslog tag agh-lists', c.has('logger -t agh-lists -- applied'))
 try:
     import yaml as pyyaml
@@ -381,7 +394,19 @@ c = case(sett={**SET, 'blocklists': SET['blocklists'] + [{'name': 'Rewrites only
 ok('a list whose rules all carry a modifier: applied, with a note that it was not tested', c.rc == 0 and c.says('applied: 4 blocklists')
    and c.says('note: Rewrites only: not tested, it has no plain rule'))
 
+c = case(sett={**SET, 'blocklists': SET['blocklists'] + [{'name': 'Twin', 'url': TW, 'why': 't'}]}).run('--apply')
+ok('a list that the others cover: applied, with a note', c.rc == 0 and c.says('applied: 4 blocklists') and c.says('note: Twin: the other lists block all it has'))
+ok('a list with a domain of its own: no such note', c.out.count('the other lists block all it has') == 1)
+c = case(updater=False).run('--apply')
+ok('a host without the updater: applied', c.rc == 0 and c.says('applied: 3 blocklists') and not os.path.exists(c.lock))
+
 # --- refusals before anything changes ---
+c = case()
+with open(c.lock, 'w') as held:
+    fcntl.flock(held, fcntl.LOCK_EX)
+    c.run('--apply')
+ok('the updater at work: STOP, nothing changed', c.rc == 1 and c.says('agh_autoupdate.sh is at work') and c.now == c.before and not c.has('systemctl stop'))
+ok('after it: applied', lambda: c.run('--apply').rc == 0 and c.says('applied: 3 blocklists'))
 c = case(yaml=YAML.replace('  blocking_mode: default', '  blocking_mode: nxdomain')).run('--apply')
 ok('blocking_mode nxdomain: STOP, nothing changed', c.rc == 1 and c.says('blocking_mode is nxdomain') and c.now == c.before and not c.has('systemctl stop'))
 c = case(listen='10.0.0.99').run('--apply')

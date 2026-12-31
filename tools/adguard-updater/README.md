@@ -37,7 +37,7 @@ To hear about it, put `TELEGRAM_BOT_TOKEN=` and `TELEGRAM_CHAT_ID=` into `/etc/a
 - It needs GitHub.
 - For the ad domain it asks for `adnxs.com`. If your lists don't block that one, set `BLOCK_CANARY` in `/etc/default/agh-autoupdate` to one they do.
 - `--check-config` doesn't catch everything. A rewrite that a new version refuses only shows when it starts. That's what step 5 is for.
-- The way back keeps one version. The query log isn't saved.
+- The way back keeps one version: the program, the settings, and a copy of `data/` without the query log. The script itself only puts back the first two. The copy is made while AdGuard Home runs, so its newest statistics may be missing.
 - An older version may not read settings that a newer one has rewritten. So don't put back the program alone, always both.
 
 ## For developers
