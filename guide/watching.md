@@ -2,28 +2,12 @@
 
 Prometheus for numbers, Loki for logs, Uptime Kuma for "does it answer", Grafana for looking at it, and one group chat.
 
-```mermaid
----
-config:
-  look: classic
-  theme: base
-  htmlLabels: false
-  flowchart: {wrappingWidth: 900, padding: 16, diagramPadding: 10, nodeSpacing: 30, rankSpacing: 42}
-  themeVariables: {primaryColor: "#1b2733", primaryTextColor: "#e6edf3", primaryBorderColor: "#3fb68b", lineColor: "#7d8794", clusterBkg: "#8b949e1f", clusterBorder: "#8b949e80", titleColor: "#737d88", edgeLabelBackground: "#303a46"}
-  themeCSS: ".node rect, .cluster rect {rx: 8px; ry: 8px} .edgeLabel rect, .edgeLabel .background {opacity: 1; fill: #303a46; rx: 5px} .edgeLabel text, .edgeLabel tspan {fill: #e6edf3; font-size: 14px} .cluster-label text, .cluster-label tspan {font-weight: 600}"
----
-flowchart TB
-  all["Every machine, every container, every job"]
-  all -->|"numbers"| prom["Prometheus"]
-  all -->|"logs"| loki["Loki"]
-  all -->|"does it<br/>answer?"| kuma["Uptime<br/>Kuma"]
-  all -.->|"I'm alive"| out["A watcher<br/>outside the house"]
-  prom --> graf["Grafana"]
-  loki --> graf
-  graf --> chat["One group chat"]
-  kuma --> chat
-  out -->|"when all<br/>is silent"| chat
-```
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/watching-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="img/watching-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="img/watching-dark.svg">
+  <img alt="Every machine, container and job sends numbers to Prometheus and logs to Loki, and Grafana shows both. Uptime Kuma asks whether things answer. A watcher outside the house hears that all is alive. All three write into one quiet group chat, the watcher only when all is silent." src="img/watching.svg">
+</picture>
 
 ## Four questions, four tools
 

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="369" viewBox="0 0 720 369" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>Which virtual machine gets which hardware: the network cards go to the firewall, the UPS on USB to the UPS software, the first SSD to DNS 1 and half of the other VMs, the second SSD to DNS 2 and the other half, a disk for backups to the backup server, the whole disk controller to the NAS, and the whole graphics card to Docker.</title>
+<path d="M200.5 48L285 48" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M200.5 98L285 98" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M200.5 148L285 148" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M200.5 198L285 198" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M200.5 248L285 248" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M200.5 298L285 298" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M200.5 348L285 348" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<text x="1" y="14" font-size="13" font-weight="600" fill="#9198a1">The hardware</text>
+<text x="290" y="14" font-size="13" font-weight="600" fill="#9198a1">The virtual machines</text>
+<rect x="0.5" y="28" width="200" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="14.5" y="53" font-size="15" font-weight="600" fill="#f0f6fc">Network cards</text>
+<rect x="290" y="28" width="429.5" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="304" y="53" font-size="15" font-weight="600" fill="#f0f6fc">Firewall</text>
+<text x="367.45" y="53" font-size="13" fill="#9198a1">a foot in every network but one</text>
+<path d="M290 48L282 52.2L282 43.8Z" fill="#7d8590"/>
+<rect x="0.5" y="78" width="200" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="14.5" y="103" font-size="15" font-weight="600" fill="#f0f6fc">UPS, on USB</text>
+<rect x="290" y="78" width="429.5" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="304" y="103" font-size="15" font-weight="600" fill="#f0f6fc">UPS software</text>
+<text x="408.539" y="103" font-size="13" fill="#9198a1">hears when the power goes</text>
+<path d="M290 98L282 102.2L282 93.8Z" fill="#7d8590"/>
+<rect x="0.5" y="128" width="200" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="14.5" y="153" font-size="15" font-weight="600" fill="#f0f6fc">First SSD</text>
+<rect x="290" y="128" width="429.5" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="304" y="153" font-size="15" font-weight="600" fill="#f0f6fc">DNS 1</text>
+<text x="355.335" y="153" font-size="13" fill="#9198a1">and half of the other VMs</text>
+<path d="M290 148L282 152.2L282 143.8Z" fill="#7d8590"/>
+<rect x="0.5" y="178" width="200" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="14.5" y="203" font-size="15" font-weight="600" fill="#f0f6fc">Second SSD</text>
+<rect x="290" y="178" width="429.5" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="304" y="203" font-size="15" font-weight="600" fill="#f0f6fc">DNS 2</text>
+<text x="357.823" y="203" font-size="13" fill="#9198a1">and the other half</text>
+<path d="M290 198L282 202.2L282 193.8Z" fill="#7d8590"/>
+<rect x="0.5" y="228" width="200" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="14.5" y="253" font-size="15" font-weight="600" fill="#f0f6fc">A disk for backups</text>
+<rect x="290" y="228" width="429.5" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="304" y="253" font-size="15" font-weight="600" fill="#f0f6fc">Backup server</text>
+<text x="413.444" y="253" font-size="13" fill="#9198a1">shares nothing with what it saves</text>
+<path d="M290 248L282 252.2L282 243.8Z" fill="#7d8590"/>
+<rect x="0.5" y="278" width="200" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="14.5" y="303" font-size="15" font-weight="600" fill="#f0f6fc">Disk controller</text>
+<rect x="290" y="278" width="429.5" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="304" y="303" font-size="15" font-weight="600" fill="#f0f6fc">NAS</text>
+<text x="343.779" y="303" font-size="13" fill="#9198a1">gets the whole card</text>
+<path d="M290 298L282 302.2L282 293.8Z" fill="#7d8590"/>
+<rect x="0.5" y="328" width="200" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="14.5" y="353" font-size="15" font-weight="600" fill="#f0f6fc">Graphics card</text>
+<rect x="290" y="328" width="429.5" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="304" y="353" font-size="15" font-weight="600" fill="#f0f6fc">Docker</text>
+<text x="363.435" y="353" font-size="13" fill="#9198a1">gets the whole card</text>
+<path d="M290 348L282 352.2L282 343.8Z" fill="#7d8590"/>
+</svg>

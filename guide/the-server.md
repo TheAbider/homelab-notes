@@ -2,40 +2,12 @@
 
 An old workstation with two processors, plenty of memory, and VMware ESXi 8.
 
-```mermaid
----
-config:
-  look: classic
-  theme: base
-  htmlLabels: false
-  flowchart: {wrappingWidth: 900, padding: 16, diagramPadding: 10, nodeSpacing: 30, rankSpacing: 42}
-  themeVariables: {primaryColor: "#1b2733", primaryTextColor: "#e6edf3", primaryBorderColor: "#3fb68b", lineColor: "#7d8794", clusterBkg: "#8b949e1f", clusterBorder: "#8b949e80", titleColor: "#737d88", edgeLabelBackground: "#303a46"}
-  themeCSS: ".node rect, .cluster rect {rx: 8px; ry: 8px} .edgeLabel rect, .edgeLabel .background {opacity: 1; fill: #303a46; rx: 5px} .edgeLabel text, .edgeLabel tspan {fill: #e6edf3; font-size: 14px} .cluster-label text, .cluster-label tspan {font-weight: 600} .cluster[id$=-vms] .cluster-label {translate: -21px 0} .cluster[id$=-hw] .cluster-label {translate: -48px 0}"
----
-flowchart LR
-  subgraph hw["The hardware"]
-    nic["Network cards"]
-    usb["UPS, by USB"]
-    ssd1["First SSD"]
-    ssd2["Second SSD"]
-    hba["Disk controller"]
-    gpu["Graphics card"]
-  end
-  subgraph vms["The virtual machines"]
-    fw["Firewall"]
-    ups["UPS software"]
-    dns1["DNS 1"]
-    dns2["DNS 2"]
-    nas["NAS"]
-    docker["Docker"]
-  end
-  nic -->|"all networks"| fw
-  usb --> ups
-  ssd1 --> dns1
-  ssd2 --> dns2
-  hba -->|"handed over whole"| nas
-  gpu -->|"handed over whole"| docker
-```
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/the-server-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="img/the-server-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="img/the-server-dark.svg">
+  <img alt="Which virtual machine gets which hardware: the network cards go to the firewall, the UPS on USB to the UPS software, the first SSD to DNS 1 and half of the other VMs, the second SSD to DNS 2 and the other half, a disk for backups to the backup server, the whole disk controller to the NAS, and the whole graphics card to Docker." src="img/the-server.svg">
+</picture>
 
 ## What gets a VM
 

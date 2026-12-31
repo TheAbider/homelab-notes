@@ -2,26 +2,12 @@
 
 A VPN for me, a tunnel for the few apps other people use, and nothing else.
 
-```mermaid
----
-config:
-  look: classic
-  theme: base
-  htmlLabels: false
-  flowchart: {wrappingWidth: 900, padding: 16, diagramPadding: 10, nodeSpacing: 30, rankSpacing: 42}
-  themeVariables: {primaryColor: "#1b2733", primaryTextColor: "#e6edf3", primaryBorderColor: "#3fb68b", lineColor: "#7d8794", clusterBkg: "#8b949e1f", clusterBorder: "#8b949e80", titleColor: "#737d88", edgeLabelBackground: "#303a46"}
-  themeCSS: ".node rect, .cluster rect {rx: 8px; ry: 8px} .edgeLabel rect, .edgeLabel .background {opacity: 1; fill: #303a46; rx: 5px} .edgeLabel text, .edgeLabel tspan {fill: #e6edf3; font-size: 14px} .cluster-label text, .cluster-label tspan {font-weight: 600}"
----
-flowchart TB
-  me["You, anywhere"] -->|"VPN"| dns["The DNS servers,<br/>which route it"]
-  dns --> admin["What you<br/>may reach"]
-  friends["Family and friends,<br/>in a browser"] --> cf["Cloudflare"]
-  cf ---|"tunnel, opened<br/>from inside"| tun["cloudflared,<br/>on the public network"]
-  tun --> app["The app"]
-  app -.-|"blocked by<br/>the firewall"| house["The rest<br/>of the house"]
-  house ~~~ room[" "]
-  style room fill:none,stroke:none
-```
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/from-outside-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="img/from-outside-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="img/from-outside-dark.svg">
+  <img alt="You come in over a VPN: the DNS servers pass it on to what you may reach. Family and friends open a page at Cloudflare. cloudflared at home has opened a tunnel to it from inside and passes them on to the app. Both sit on a network of their own, and from there nothing reaches the rest of the house." src="img/from-outside.svg">
+</picture>
 
 ## Who needs what
 

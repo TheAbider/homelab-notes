@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="358" height="423" viewBox="0 0 358 423" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>Every machine, container and job sends numbers to Prometheus and logs to Loki, and Grafana shows both. Uptime Kuma asks whether things answer. A watcher outside the house hears that all is alive. All three write into one quiet group chat, the watcher only when all is silent.</title>
+<path d="M14 41L14 323" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M14 93L31 93" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M14 166L31 166" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M14 239L31 239" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M14 323L31 323" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M202 93L225 93" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M202 166L225 166" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M326 129.5L337 129.5Q345 129.5 345 137.5L345 377" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M202 239L345 239" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M202 323L345 323" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<rect x="0.5" y="1" width="357" height="40" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="179" y="26" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Every machine, container and job</text>
+<text x="36" y="65" font-size="13" fill="#59636e">numbers</text>
+<rect x="36" y="73" width="166" height="40" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="119" y="98" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Prometheus</text>
+<text x="36" y="138" font-size="13" fill="#59636e">logs</text>
+<rect x="36" y="146" width="166" height="40" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="119" y="171" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Loki</text>
+<text x="36" y="211" font-size="13" fill="#59636e">does it answer?</text>
+<rect x="36" y="219" width="166" height="40" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="119" y="244" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Uptime Kuma</text>
+<text x="36" y="284" font-size="13" fill="#59636e">I'm alive</text>
+<rect x="36" y="292" width="166" height="62" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="119" y="318" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">A watcher</text>
+<text x="119" y="338" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">outside the house</text>
+<path d="M36 93L28 97.2L28 88.8Z" fill="#818b98"/>
+<path d="M36 166L28 170.2L28 161.8Z" fill="#818b98"/>
+<path d="M36 239L28 243.2L28 234.8Z" fill="#818b98"/>
+<path d="M36 323L28 327.2L28 318.8Z" fill="#818b98"/>
+<rect x="230" y="73" width="96" height="113" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="278" y="134.5" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Grafana</text>
+<path d="M230 93L222 97.2L222 88.8Z" fill="#818b98"/>
+<path d="M230 166L222 170.2L222 161.8Z" fill="#818b98"/>
+<rect x="0.5" y="382" width="357" height="40" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+<text x="179" y="407" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">One quiet group chat</text>
+<path d="M345 382L340.8 374L349.2 374Z" fill="#818b98"/>
+<text x="338" y="315" font-size="13" text-anchor="end" fill="#59636e">when all is silent</text>
+</svg>

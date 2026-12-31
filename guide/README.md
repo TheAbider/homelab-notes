@@ -4,39 +4,12 @@ One server does everything here: the internet connection, the networks, the file
 
 They go with the [notes](../README.md#notes), which are about single things that took me hours to find out.
 
-```mermaid
----
-config:
-  look: classic
-  theme: base
-  htmlLabels: false
-  flowchart: {wrappingWidth: 900, padding: 16, diagramPadding: 10, nodeSpacing: 30, rankSpacing: 42}
-  themeVariables: {primaryColor: "#1b2733", primaryTextColor: "#e6edf3", primaryBorderColor: "#3fb68b", lineColor: "#7d8794", clusterBkg: "#8b949e1f", clusterBorder: "#8b949e80", titleColor: "#737d88", edgeLabelBackground: "#303a46"}
-  themeCSS: ".node rect, .cluster rect {rx: 8px; ry: 8px} .edgeLabel rect, .edgeLabel .background {opacity: 1; fill: #303a46; rx: 5px} .edgeLabel text, .edgeLabel tspan {fill: #e6edf3; font-size: 14px} .cluster-label text, .cluster-label tspan {font-weight: 600} .cluster[id$=-server] .cluster-label {translate: 70px 0}"
----
-flowchart TB
-  net["Internet"]
-  subgraph server["One server, everything in virtual machines"]
-    fw["Firewall<br/>pfSense"]
-    dns["Two DNS servers<br/>AdGuard Home"]
-    docker["Docker<br/>all the apps"]
-    nas["NAS<br/>TrueNAS"]
-    bk["Backup server<br/>Veeam"]
-  end
-  house["The house<br/>phones, laptops,<br/>TVs, gadgets"]
-  away["A copy<br/>outside the house"]
-  chat["One quiet<br/>group chat"]
-  net --- fw
-  fw --- house
-  fw --- dns
-  fw --- docker
-  docker ---|"files"| nas
-  nas -->|"photos,<br/>documents"| bk
-  bk -->|"encrypted"| away
-  docker -->|"alerts"| chat
-  away ~~~ room[" "]
-  style room fill:none,stroke:none
-```
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/overview-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="img/overview-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="img/overview-dark.svg">
+  <img alt="One server holds the firewall, two DNS servers, Docker, the NAS and the backup server, each in a virtual machine. The internet and the house meet at the firewall. Docker uses the files on the NAS, and the NAS sends photos and documents to the backup server. Alerts go to one group chat, and an encrypted copy goes outside the house." src="img/overview.svg">
+</picture>
 
 Every box inside the server is a virtual machine. The firewall stands between every two networks, so nothing talks to anything else unless a rule says so.
 

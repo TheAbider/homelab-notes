@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="358" height="516" viewBox="0 0 358 516" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>A timer starts the job. If the last run is still going, it stops and says nothing. If somebody is using the thing or a backup runs, it tries again tomorrow night. Otherwise it keeps the old version and does its work. If it doesn't work afterwards, the old version goes back and the chat hears about it. If it does, the job leaves a time stamp.</title>
+<path d="M102.5 43L102.5 64" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M204.5 99L239 99" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M102.5 129L102.5 150" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M204.5 195L239 195" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M102.5 235L102.5 256" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M102.5 321L102.5 342" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M204.5 397L239 397" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M102.5 447L102.5 468" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<rect x="0.5" y="1" width="204" height="42" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="102.5" y="27" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">A timer starts the job</text>
+<rect x="0.5" y="69" width="204" height="60" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+<text x="102.5" y="94" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Is the last run</text>
+<text x="102.5" y="114" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">still going?</text>
+<path d="M102.5 69L98.3 61L106.7 61Z" fill="#818b98"/>
+<rect x="244" y="69" width="113.5" height="60" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="300.75" y="94" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Stop, say</text>
+<text x="300.75" y="114" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">nothing</text>
+<path d="M244 99L236 103.2L236 94.8Z" fill="#818b98"/>
+<text x="224" y="92" font-size="13" text-anchor="middle" fill="#59636e">yes</text>
+<rect x="0.5" y="155" width="204" height="80" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+<text x="102.5" y="190" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Is anybody using it?</text>
+<text x="102.5" y="210" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Is a backup running?</text>
+<path d="M102.5 155L98.3 147L106.7 147Z" fill="#818b98"/>
+<text x="113.5" y="146" font-size="13" fill="#59636e">no</text>
+<rect x="244" y="155" width="113.5" height="80" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="300.75" y="180" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Try again</text>
+<text x="300.75" y="200" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">tomorrow</text>
+<text x="300.75" y="220" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">night</text>
+<path d="M244 195L236 199.2L236 190.8Z" fill="#818b98"/>
+<text x="224" y="188" font-size="13" text-anchor="middle" fill="#59636e">yes</text>
+<rect x="0.5" y="261" width="204" height="60" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="102.5" y="286" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Keep the old</text>
+<text x="102.5" y="306" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">version, then do it</text>
+<path d="M102.5 261L98.3 253L106.7 253Z" fill="#818b98"/>
+<text x="113.5" y="252" font-size="13" fill="#59636e">no</text>
+<rect x="0.5" y="347" width="204" height="100" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+<text x="102.5" y="392" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Does it really</text>
+<text x="102.5" y="412" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">work afterwards?</text>
+<path d="M102.5 347L98.3 339L106.7 339Z" fill="#818b98"/>
+<rect x="244" y="347" width="113.5" height="100" rx="8" fill="#ffebe9" stroke="#ff8182"/>
+<text x="300.75" y="372" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Put the</text>
+<text x="300.75" y="392" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">old version</text>
+<text x="300.75" y="412" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">back, tell</text>
+<text x="300.75" y="432" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">the chat</text>
+<path d="M244 397L236 401.2L236 392.8Z" fill="#818b98"/>
+<text x="224" y="390" font-size="13" text-anchor="middle" fill="#59636e">no</text>
+<rect x="0.5" y="473" width="204" height="42" rx="8" fill="#dafbe1" stroke="#4ac26b"/>
+<text x="102.5" y="499" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Leave a time stamp</text>
+<path d="M102.5 473L98.3 465L106.7 465Z" fill="#818b98"/>
+<text x="113.5" y="464" font-size="13" fill="#59636e">yes</text>
+</svg>

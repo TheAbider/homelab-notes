@@ -2,26 +2,12 @@
 
 Veeam in a Windows VM saves the other VMs and the files, onto a disk that's only for that, and a copy leaves the house.
 
-```mermaid
----
-config:
-  look: classic
-  theme: base
-  htmlLabels: false
-  flowchart: {wrappingWidth: 900, padding: 16, diagramPadding: 10, nodeSpacing: 30, rankSpacing: 42}
-  themeVariables: {primaryColor: "#1b2733", primaryTextColor: "#e6edf3", primaryBorderColor: "#3fb68b", lineColor: "#7d8794", clusterBkg: "#8b949e1f", clusterBorder: "#8b949e80", titleColor: "#737d88", edgeLabelBackground: "#303a46"}
-  themeCSS: ".node rect, .cluster rect {rx: 8px; ry: 8px} .edgeLabel rect, .edgeLabel .background {opacity: 1; fill: #303a46; rx: 5px} .edgeLabel text, .edgeLabel tspan {fill: #e6edf3; font-size: 14px} .cluster-label text, .cluster-label tspan {font-weight: 600}"
----
-flowchart TB
-  db["Databases write<br/>themselves into files"] --> vms["All VMs"]
-  conf["The NAS writes out<br/>its settings"] --> files["Photos, documents,<br/>settings"]
-  vms -->|"every night"| disk["The backup server's<br/>own disk"]
-  files -->|"every night"| disk
-  files --> snap["Snapshots<br/>on the NAS,<br/>every hour"]
-  disk -->|"encrypted"| off["Outside the house,<br/>old versions kept"]
-  off ~~~ room[" "]
-  style room fill:none,stroke:none
-```
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/backups-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="img/backups-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="img/backups-dark.svg">
+  <img alt="Every night all VMs, and photos, documents and settings, go to a disk that only the backup server has. From there an encrypted copy goes outside the house, where old versions are kept for up to a year. The NAS itself takes a snapshot every hour." src="img/backups.svg">
+</picture>
 
 ## How it's put together
 

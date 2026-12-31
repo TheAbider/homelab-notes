@@ -2,28 +2,12 @@
 
 Whatever can look after itself does. It checks whether it worked, goes back if it didn't, and says so.
 
-```mermaid
----
-config:
-  look: classic
-  theme: base
-  htmlLabels: false
-  flowchart: {wrappingWidth: 900, padding: 16, diagramPadding: 10, nodeSpacing: 30, rankSpacing: 42}
-  themeVariables: {primaryColor: "#1b2733", primaryTextColor: "#e6edf3", primaryBorderColor: "#3fb68b", lineColor: "#7d8794", clusterBkg: "#8b949e1f", clusterBorder: "#8b949e80", titleColor: "#737d88", edgeLabelBackground: "#303a46"}
-  themeCSS: ".node rect, .cluster rect {rx: 8px; ry: 8px} .edgeLabel rect, .edgeLabel .background {opacity: 1; fill: #303a46; rx: 5px} .edgeLabel text, .edgeLabel tspan {fill: #e6edf3; font-size: 14px} .cluster-label text, .cluster-label tspan {font-weight: 600}"
----
-flowchart TB
-  start["A timer starts the job"] --> lock["Is the last run<br/>still going?"]
-  lock -->|"yes"| stop1["Stop,<br/>say nothing"]
-  lock -->|"no"| busy["Is anybody using it?<br/>Is a backup running?"]
-  busy -->|"yes"| later["Try again<br/>tomorrow night"]
-  busy -->|"no"| copy["Keep the old version"]
-  copy --> run["Do it"]
-  run --> ok["Does it really work<br/>afterwards?"]
-  ok -->|"yes"| stamp["Leave a time stamp"]
-  ok -->|"no"| back["Put the old<br/>version back"]
-  back --> say["Tell the chat"]
-```
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/by-itself-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="img/by-itself-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="img/by-itself-dark.svg">
+  <img alt="A timer starts the job. If the last run is still going, it stops and says nothing. If somebody is using the thing or a backup runs, it tries again tomorrow night. Otherwise it keeps the old version and does its work. If it doesn't work afterwards, the old version goes back and the chat hears about it. If it does, the job leaves a time stamp." src="img/by-itself.svg">
+</picture>
 
 ## A night and a week
 

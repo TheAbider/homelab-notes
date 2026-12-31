@@ -2,30 +2,12 @@
 
 TrueNAS in a VM, with its own disk controller and a pool of mirrored disks.
 
-```mermaid
----
-config:
-  look: classic
-  theme: base
-  htmlLabels: false
-  flowchart: {wrappingWidth: 900, padding: 16, diagramPadding: 10, nodeSpacing: 30, rankSpacing: 42}
-  themeVariables: {primaryColor: "#1b2733", primaryTextColor: "#e6edf3", primaryBorderColor: "#3fb68b", lineColor: "#7d8794", clusterBkg: "#8b949e1f", clusterBorder: "#8b949e80", titleColor: "#737d88", edgeLabelBackground: "#303a46"}
-  themeCSS: ".node rect, .cluster rect {rx: 8px; ry: 8px} .edgeLabel rect, .edgeLabel .background {opacity: 1; fill: #303a46; rx: 5px} .edgeLabel text, .edgeLabel tspan {fill: #e6edf3; font-size: 14px} .cluster-label text, .cluster-label tspan {font-weight: 600}"
----
-flowchart TB
-  disks["Disks in pairs,<br/>on a controller of their own"] --> pool["One pool"]
-  pool --> personal["Photos and<br/>documents"]
-  pool --> media["Media"]
-  personal --> snap["Snapshots,<br/>every hour"]
-  personal -->|"SMB,<br/>read-only"| bk["Backup<br/>server"]
-  personal -->|"NFS"| docker["Docker"]
-  media -->|"NFS"| docker
-  media -->|"SMB"| laptop["Your<br/>laptop"]
-  docker ~~~ room[" "]
-  laptop ~~~ room2[" "]
-  style room fill:none,stroke:none
-  style room2 fill:none,stroke:none
-```
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/storage-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="img/storage-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="img/storage-dark.svg">
+  <img alt="One pool of disks in pairs holds photos and documents, with a snapshot every hour, and media without snapshots. Docker reaches both over NFS, your laptop the media over SMB, and the backup server may only read photos and documents." src="img/storage.svg">
+</picture>
 
 ## How it's put together
 

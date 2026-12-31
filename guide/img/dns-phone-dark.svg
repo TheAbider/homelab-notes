@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="358" height="579" viewBox="0 0 358 579" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>Every device in the house asks two DNS servers that know the same. A name on a blocklist leads nowhere, our own apps lead to the reverse proxy, the firewall answers for the devices of the house, and Quad9 and Cloudflare for everything else, both at once and encrypted. When both are silent, Unbound asks the name servers of the internet.</title>
+<path d="M179 41L179 58" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M16 121L16 549" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M16 185L35 185" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M16 276L35 276" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M16 367L35 367" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M16 458L35 458" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M16 549L35 549" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<rect x="0.5" y="1" width="357" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="179" y="26" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Every device in the house</text>
+<rect x="0.5" y="63" width="357" height="58" rx="8" fill="#121d2f" stroke="#388bfd"/>
+<text x="179" y="88" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Two DNS servers</text>
+<text x="179" y="106" font-size="13" text-anchor="middle" fill="#9198a1">both know the same, so one can restart</text>
+<path d="M179 63L174.8 55L183.2 55Z" fill="#7d8590"/>
+<text x="40" y="148" font-size="13" fill="#9198a1">a name on a blocklist</text>
+<rect x="40" y="156" width="317.5" height="58" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="54" y="181" font-size="15" font-weight="600" fill="#f0f6fc">Nowhere</text>
+<text x="54" y="199" font-size="13" fill="#9198a1">an address that leads to nothing</text>
+<text x="40" y="239" font-size="13" fill="#9198a1">one of our apps</text>
+<rect x="40" y="247" width="317.5" height="58" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="54" y="272" font-size="15" font-weight="600" fill="#f0f6fc">The reverse proxy</text>
+<text x="54" y="290" font-size="13" fill="#9198a1">sorts them by name</text>
+<text x="40" y="330" font-size="13" fill="#9198a1">a device in the house</text>
+<rect x="40" y="338" width="317.5" height="58" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="54" y="363" font-size="15" font-weight="600" fill="#f0f6fc">The firewall</text>
+<text x="54" y="381" font-size="13" fill="#9198a1">it gave them their addresses</text>
+<text x="40" y="421" font-size="13" fill="#9198a1">any other name</text>
+<rect x="40" y="429" width="317.5" height="58" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="54" y="454" font-size="15" font-weight="600" fill="#f0f6fc">Quad9 and Cloudflare</text>
+<text x="54" y="472" font-size="13" fill="#9198a1">both at once, encrypted</text>
+<text x="40" y="512" font-size="13" fill="#9198a1">when both are silent</text>
+<rect x="40" y="520" width="317.5" height="58" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="54" y="545" font-size="15" font-weight="600" fill="#f0f6fc">Unbound</text>
+<text x="54" y="563" font-size="13" fill="#9198a1">asks the internet's own name servers</text>
+<path d="M40 185L32 189.2L32 180.8Z" fill="#7d8590"/>
+<path d="M40 276L32 280.2L32 271.8Z" fill="#7d8590"/>
+<path d="M40 367L32 371.2L32 362.8Z" fill="#7d8590"/>
+<path d="M40 458L32 462.2L32 453.8Z" fill="#7d8590"/>
+<path d="M40 549L32 553.2L32 544.8Z" fill="#7d8590"/>
+</svg>

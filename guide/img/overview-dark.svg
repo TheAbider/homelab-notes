@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>One server holds the firewall, two DNS servers, Docker, the NAS and the backup server, each in a virtual machine. The internet and the house meet at the firewall. Docker uses the files on the NAS, and the NAS sends photos and documents to the backup server. Alerts go to one group chat, and an encrypted copy goes outside the house.</title>
+<rect x="0.5" y="90" width="719" height="221" rx="12" fill="#010409" stroke="#3d444d"/>
+<path d="M85 59L85 107" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M435 59L435 107" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M88 165L88 193" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M237 165L237 193" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M415 165L415 193" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M632 165L632 193" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M303 231L349 231" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M476 231L559 231" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M159 311L159 354" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M632 269L632 354" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<rect x="20" y="1" width="130" height="58" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="85" y="35" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Internet</text>
+<rect x="170" y="1" width="530" height="58" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="435" y="26" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">The house</text>
+<text x="435" y="44" font-size="13" text-anchor="middle" fill="#9198a1">phones, laptops, TVs, gadgets</text>
+<rect x="20" y="107" width="680" height="58" rx="8" fill="#121d2f" stroke="#388bfd"/>
+<text x="360" y="132" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Firewall</text>
+<text x="360" y="150" font-size="13" text-anchor="middle" fill="#9198a1">pfSense. Nothing crosses from one network to another without a rule</text>
+<rect x="20" y="193" width="136" height="76" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="88" y="218" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">DNS</text>
+<text x="88" y="236" font-size="13" text-anchor="middle" fill="#9198a1">two AdGuard</text>
+<text x="88" y="254" font-size="13" text-anchor="middle" fill="#9198a1">Homes</text>
+<rect x="176" y="193" width="122" height="76" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="237" y="227" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Docker</text>
+<text x="237" y="245" font-size="13" text-anchor="middle" fill="#9198a1">all the apps</text>
+<rect x="354" y="193" width="122" height="76" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="415" y="227" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">NAS</text>
+<text x="415" y="245" font-size="13" text-anchor="middle" fill="#9198a1">TrueNAS</text>
+<rect x="564" y="193" width="136" height="76" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="632" y="227" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Backup server</text>
+<text x="632" y="245" font-size="13" text-anchor="middle" fill="#9198a1">Veeam</text>
+<path d="M354 231L346 235.2L346 226.8Z" fill="#7d8590"/>
+<path d="M298 231L306 226.8L306 235.2Z" fill="#7d8590"/>
+<text x="326" y="223" font-size="13" text-anchor="middle" fill="#9198a1">files</text>
+<path d="M564 231L556 235.2L556 226.8Z" fill="#7d8590"/>
+<text x="520" y="207" font-size="13" text-anchor="middle" fill="#9198a1">photos,</text>
+<text x="520" y="223" font-size="13" text-anchor="middle" fill="#9198a1">documents</text>
+<text x="20" y="296" font-size="13" font-weight="600" fill="#9198a1">One server, everything in virtual machines</text>
+<rect x="20" y="359" width="278" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="159" y="384" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">One quiet group chat</text>
+<rect x="422" y="359" width="278" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="561" y="384" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">A copy outside the house</text>
+<path d="M159 359L154.8 351L163.2 351Z" fill="#7d8590"/>
+<text x="171" y="339" font-size="13" fill="#9198a1">alerts</text>
+<path d="M632 359L627.8 351L636.2 351Z" fill="#7d8590"/>
+<text x="644" y="339" font-size="13" fill="#9198a1">encrypted</text>
+</svg>

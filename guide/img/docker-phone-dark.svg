@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="358" height="473" viewBox="0 0 358 473" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>A browser asks for photos.lab.example.com and reaches Caddy, the reverse proxy, on the front network. Caddy passes it on to Photos, Cloud or Grafana. Photos and Cloud each share a back network with their own database, and nobody else is on it.</title>
+<rect x="0.5" y="86" width="174" height="386" rx="12" fill="#010409" stroke="#3d444d"/>
+<rect x="206" y="179" width="151.5" height="86" rx="12" fill="#010409" stroke="#3d444d"/>
+<rect x="206" y="277" width="151.5" height="86" rx="12" fill="#010409" stroke="#3d444d"/>
+<path d="M140 59L140 117" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M22 180L22 430" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M22 234L31 234" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M22 332L31 332" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M22 430L31 430" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M162 234L213 234" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M162 332L213 332" fill="none" stroke="#7d8590" stroke-width="1.5"/>
+<rect x="0.5" y="1" width="357" height="58" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="179" y="26" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">You</text>
+<text x="179" y="44" font-size="13" text-anchor="middle" fill="#9198a1">photos.lab.example.com</text>
+<rect x="12" y="122" width="150" height="58" rx="8" fill="#121d2f" stroke="#388bfd"/>
+<text x="87" y="147" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Caddy</text>
+<text x="87" y="165" font-size="13" text-anchor="middle" fill="#9198a1">sorts by name</text>
+<path d="M140 122L135.8 114L144.2 114Z" fill="#7d8590"/>
+<rect x="36" y="204" width="126" height="60" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="99" y="239" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Photos</text>
+<rect x="36" y="302" width="126" height="60" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="99" y="337" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Cloud</text>
+<rect x="36" y="400" width="126" height="60" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="99" y="435" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Grafana</text>
+<path d="M36 234L28 238.2L28 229.8Z" fill="#7d8590"/>
+<path d="M36 332L28 336.2L28 327.8Z" fill="#7d8590"/>
+<path d="M36 430L28 434.2L28 425.8Z" fill="#7d8590"/>
+<text x="16.5" y="109" font-size="13" font-weight="600" fill="#9198a1">Front network</text>
+<rect x="218" y="215" width="128" height="38" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="282" y="239" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Its database</text>
+<text x="222" y="202" font-size="13" font-weight="600" fill="#9198a1">Back network 1</text>
+<path d="M218 234L210 238.2L210 229.8Z" fill="#7d8590"/>
+<rect x="218" y="313" width="128" height="38" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="282" y="337" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Its database</text>
+<text x="222" y="300" font-size="13" font-weight="600" fill="#9198a1">Back network 2</text>
+<path d="M218 332L210 336.2L210 327.8Z" fill="#7d8590"/>
+<text x="206" y="425" font-size="13" fill="#9198a1">No separate database,</text>
+<text x="206" y="443" font-size="13" fill="#9198a1">so no back network</text>
+</svg>

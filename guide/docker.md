@@ -2,30 +2,12 @@
 
 One Debian VM with Docker. All apps are in one compose file, about 50 containers.
 
-```mermaid
----
-config:
-  look: classic
-  theme: base
-  htmlLabels: false
-  flowchart: {wrappingWidth: 900, padding: 16, diagramPadding: 10, nodeSpacing: 30, rankSpacing: 42}
-  themeVariables: {primaryColor: "#1b2733", primaryTextColor: "#e6edf3", primaryBorderColor: "#3fb68b", lineColor: "#7d8794", clusterBkg: "#8b949e1f", clusterBorder: "#8b949e80", titleColor: "#737d88", edgeLabelBackground: "#303a46"}
-  themeCSS: ".node rect, .cluster rect {rx: 8px; ry: 8px} .edgeLabel rect, .edgeLabel .background {opacity: 1; fill: #303a46; rx: 5px} .edgeLabel text, .edgeLabel tspan {fill: #e6edf3; font-size: 14px} .cluster-label text, .cluster-label tspan {font-weight: 600} .cluster[id$=-front] .cluster-label {translate: -240px 0}"
----
-flowchart TB
-  you["You, by name<br/>photos.lab.example.com"] --> proxy["Reverse proxy<br/>Caddy"]
-  subgraph front["Front network"]
-    proxy --> photos["Photos"]
-    proxy --> cloud["Cloud"]
-    proxy --> graf["Grafana"]
-  end
-  db1["Its database,<br/>on back network 1"]
-  db2["Its database,<br/>on back network 2"]
-  photos --> db1
-  cloud --> db2
-  graf ~~~ room[" "]
-  style room fill:none,stroke:none
-```
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/docker-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="img/docker-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="img/docker-dark.svg">
+  <img alt="A browser asks for photos.lab.example.com and reaches Caddy, the reverse proxy, on the front network. Caddy passes it on to Photos, Cloud or Grafana. Photos and Cloud each share a back network with their own database, and nobody else is on it." src="img/docker.svg">
+</picture>
 
 ## How it's put together
 

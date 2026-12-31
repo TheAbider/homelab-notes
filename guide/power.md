@@ -2,32 +2,12 @@
 
 A UPS on the server's USB port, PowerPanel in a VM of its own, and an order in which everything goes down.
 
-```mermaid
----
-config:
-  look: classic
-  theme: base
-  sequence: {diagramMarginX: 24, diagramMarginY: 46, actorMargin: 60, width: 200, height: 52, messageMargin: 30, wrap: false, mirrorActors: false, useMaxWidth: true}
-  themeVariables: {fontSize: "15px", actorBkg: "#1b2733", actorBorder: "#3fb68b", actorTextColor: "#e6edf3", actorLineColor: "#7d8794", signalColor: "#7d8794", signalTextColor: "#e6edf3", labelBoxBkgColor: "#303a46", labelBoxBorderColor: "#4b5866", labelTextColor: "#e6edf3", loopTextColor: "#e6edf3", noteBkgColor: "#303a46", noteBorderColor: "#4b5866", noteTextColor: "#e6edf3"}
-  themeCSS: ".actor {rx: 8px; ry: 8px} .rect {rx: 8px; ry: 8px} .loopLine {stroke: #7d8794} .messageText {paint-order: stroke; stroke: #1b2733; stroke-width: 6px; stroke-linejoin: round}"
----
-sequenceDiagram
-    participant U as UPS
-    participant P as UPS software
-    participant V as The other VMs
-    participant H as The server
-    rect rgb(27, 39, 51)
-        U->>P: the power is gone
-        Note over P: waits. Most cuts<br/>last a few seconds
-        U->>P: the battery has 8 minutes left
-        P->>V: Docker, shut down
-        P->>V: backup server, NAS
-        P->>V: DNS, firewall
-        V-->>P: all off
-        P->>H: shut down, with some battery left
-        U->>H: the power is back, everything starts again in order
-    end
-```
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/power-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="img/power-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="img/power-dark.svg">
+  <img alt="When the power goes out, the battery takes over and nothing happens yet. With 8 minutes of battery left, Docker shuts down first, then the NAS and the backup server, then the firewall and DNS, and last the server itself. When the power comes back, everything starts in the opposite order." src="img/power.svg">
+</picture>
 
 ## How it's put together
 

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="358" height="333" viewBox="0 0 358 333" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>One pool of disks in pairs holds photos and documents, with a snapshot every hour, and media without snapshots. Docker reaches both over NFS, your laptop the media over SMB, and the backup server may only read photos and documents.</title>
+<rect x="0.5" y="1" width="185" height="331" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<path d="M174 124L231 124" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M179 187L231 187" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M179 241L231 241" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M179 292L231 292" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<text x="12" y="24" font-size="13" font-weight="600" fill="#59636e">One pool, disks in pairs</text>
+<rect x="12" y="36" width="21" height="28" rx="4" fill="#ffffff" stroke="#818b98"/><circle cx="22.5" cy="47" r="5.5" fill="none" stroke="#818b98"/><path d="M17 58.5h11" stroke="#818b98"/>
+<rect x="37" y="36" width="21" height="28" rx="4" fill="#ffffff" stroke="#818b98"/><circle cx="47.5" cy="47" r="5.5" fill="none" stroke="#818b98"/><path d="M42 58.5h11" stroke="#818b98"/>
+<rect x="70" y="36" width="21" height="28" rx="4" fill="#ffffff" stroke="#818b98"/><circle cx="80.5" cy="47" r="5.5" fill="none" stroke="#818b98"/><path d="M75 58.5h11" stroke="#818b98"/>
+<rect x="95" y="36" width="21" height="28" rx="4" fill="#ffffff" stroke="#818b98"/><circle cx="105.5" cy="47" r="5.5" fill="none" stroke="#818b98"/><path d="M100 58.5h11" stroke="#818b98"/>
+<rect x="128" y="36" width="21" height="28" rx="4" fill="#ffffff" stroke="#818b98"/><circle cx="138.5" cy="47" r="5.5" fill="none" stroke="#818b98"/><path d="M133 58.5h11" stroke="#818b98"/>
+<rect x="153" y="36" width="21" height="28" rx="4" fill="#ffffff" stroke="#818b98"/><circle cx="163.5" cy="47" r="5.5" fill="none" stroke="#818b98"/><path d="M158 58.5h11" stroke="#818b98"/>
+<rect x="12" y="84" width="162" height="112" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="93" y="126" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Photos and</text>
+<text x="93" y="146" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">documents</text>
+<text x="93" y="164" font-size="13" text-anchor="middle" fill="#59636e">a snapshot every hour</text>
+<rect x="12" y="208" width="162" height="112" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="93" y="260" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Media</text>
+<text x="93" y="278" font-size="13" text-anchor="middle" fill="#59636e">no snapshots</text>
+<rect x="236" y="84" width="121.5" height="80" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="296.75" y="110" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Backup</text>
+<text x="296.75" y="130" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">server</text>
+<text x="296.75" y="148" font-size="13" text-anchor="middle" fill="#59636e">only reads</text>
+<rect x="236" y="176" width="121.5" height="76" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="296.75" y="219" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Docker</text>
+<rect x="236" y="264" width="121.5" height="56" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="296.75" y="297" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Your laptop</text>
+<path d="M236 124L228 128.2L228 119.8Z" fill="#818b98"/>
+<text x="211" y="117" font-size="13" text-anchor="middle" fill="#59636e">SMB</text>
+<path d="M236 187L228 191.2L228 182.8Z" fill="#818b98"/>
+<path d="M174 187L182 182.8L182 191.2Z" fill="#818b98"/>
+<text x="211" y="180" font-size="13" text-anchor="middle" fill="#59636e">NFS</text>
+<path d="M236 241L228 245.2L228 236.8Z" fill="#818b98"/>
+<path d="M174 241L182 236.8L182 245.2Z" fill="#818b98"/>
+<text x="211" y="234" font-size="13" text-anchor="middle" fill="#59636e">NFS</text>
+<path d="M236 292L228 296.2L228 287.8Z" fill="#818b98"/>
+<path d="M174 292L182 287.8L182 296.2Z" fill="#818b98"/>
+<text x="211" y="285" font-size="13" text-anchor="middle" fill="#59636e">SMB</text>
+</svg>

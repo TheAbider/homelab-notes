@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="384" viewBox="0 0 720 384" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>A timer starts the job. If the last run is still going, it stops and says nothing. If somebody is using the thing or a backup runs, it tries again tomorrow night. Otherwise it keeps the old version and does its work. If it doesn't work afterwards, the old version goes back and the chat hears about it. If it does, the job leaves a time stamp.</title>
+<path d="M165.5 43L165.5 64" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M330.5 90L415 90" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M165.5 111L165.5 132" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M330.5 158L415 158" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M165.5 179L165.5 200" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M165.5 247L165.5 268" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M330.5 294L415 294" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M165.5 315L165.5 336" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<rect x="0.5" y="1" width="330" height="42" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="165.5" y="27" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">A timer starts the job</text>
+<rect x="0.5" y="69" width="330" height="42" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+<text x="165.5" y="95" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Is the last run still going?</text>
+<path d="M165.5 69L161.3 61L169.7 61Z" fill="#818b98"/>
+<rect x="420" y="69" width="299.5" height="42" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="569.75" y="95" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Stop, say nothing</text>
+<path d="M420 90L412 94.2L412 85.8Z" fill="#818b98"/>
+<text x="375" y="83" font-size="13" text-anchor="middle" fill="#59636e">yes</text>
+<rect x="0.5" y="137" width="330" height="42" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+<text x="165.5" y="163" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Is anybody using it? Is a backup running?</text>
+<path d="M165.5 137L161.3 129L169.7 129Z" fill="#818b98"/>
+<text x="176.5" y="128" font-size="13" fill="#59636e">no</text>
+<rect x="420" y="137" width="299.5" height="42" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="569.75" y="163" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Try again tomorrow night</text>
+<path d="M420 158L412 162.2L412 153.8Z" fill="#818b98"/>
+<text x="375" y="151" font-size="13" text-anchor="middle" fill="#59636e">yes</text>
+<rect x="0.5" y="205" width="330" height="42" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="165.5" y="231" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Keep the old version, then do it</text>
+<path d="M165.5 205L161.3 197L169.7 197Z" fill="#818b98"/>
+<text x="176.5" y="196" font-size="13" fill="#59636e">no</text>
+<rect x="0.5" y="273" width="330" height="42" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+<text x="165.5" y="299" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Does it really work afterwards?</text>
+<path d="M165.5 273L161.3 265L169.7 265Z" fill="#818b98"/>
+<rect x="420" y="273" width="299.5" height="42" rx="8" fill="#ffebe9" stroke="#ff8182"/>
+<text x="569.75" y="299" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Put the old version back, tell the chat</text>
+<path d="M420 294L412 298.2L412 289.8Z" fill="#818b98"/>
+<text x="375" y="287" font-size="13" text-anchor="middle" fill="#59636e">no</text>
+<rect x="0.5" y="341" width="330" height="42" rx="8" fill="#dafbe1" stroke="#4ac26b"/>
+<text x="165.5" y="367" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Leave a time stamp</text>
+<path d="M165.5 341L161.3 333L169.7 333Z" fill="#818b98"/>
+<text x="176.5" y="332" font-size="13" fill="#59636e">yes</text>
+</svg>

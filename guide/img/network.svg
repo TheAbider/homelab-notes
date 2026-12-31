@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="402" viewBox="0 0 720 402" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>The internet ends at the firewall, which has a foot in every network but one. On the switch and the Wi-Fi: home, media, gadgets, guests and admin. Only inside the server: DNS, public, servers and files. The storage network has no router and joins only Docker and the NAS.</title>
+<rect x="0.5" y="147" width="349" height="254" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="370.5" y="147" width="349" height="254" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<path d="M360 39L360 63" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M461.2 309L461.2 331" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M628.8 309L628.8 331" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M175 121L175 147" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M545 121L545 147" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<rect x="295" y="1" width="130" height="38" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="360" y="25" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Internet</text>
+<rect x="0.5" y="63" width="719" height="58" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+<text x="360" y="88" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Firewall</text>
+<text x="360" y="106" font-size="13" text-anchor="middle" fill="#59636e">a foot in every network but one</text>
+<rect x="12.5" y="183" width="157.5" height="58" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="91.25" y="208" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Home</text>
+<text x="91.25" y="226" font-size="13" text-anchor="middle" fill="#59636e">phones, laptops</text>
+<rect x="180" y="183" width="157.5" height="58" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="258.75" y="208" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Media</text>
+<text x="258.75" y="226" font-size="13" text-anchor="middle" fill="#59636e">TVs, players</text>
+<rect x="12.5" y="251" width="157.5" height="58" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="91.25" y="276" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Gadgets</text>
+<text x="91.25" y="294" font-size="13" text-anchor="middle" fill="#59636e">plugs, printer</text>
+<rect x="180" y="251" width="157.5" height="58" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="258.75" y="276" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Guests</text>
+<text x="258.75" y="294" font-size="13" text-anchor="middle" fill="#59636e">everybody else</text>
+<rect x="12.5" y="319" width="325" height="70" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="175" y="350" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Admin</text>
+<text x="175" y="368" font-size="13" text-anchor="middle" fill="#59636e">hypervisor, switches</text>
+<text x="16.5" y="170" font-size="13" font-weight="600" fill="#59636e">On the switch and the Wi-Fi</text>
+<rect x="382.5" y="183" width="157.5" height="58" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="461.25" y="208" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">DNS</text>
+<text x="461.25" y="226" font-size="13" text-anchor="middle" fill="#59636e">two servers</text>
+<rect x="550" y="183" width="157.5" height="58" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="628.75" y="208" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Public</text>
+<text x="628.75" y="226" font-size="13" text-anchor="middle" fill="#59636e">for people outside</text>
+<rect x="382.5" y="251" width="157.5" height="58" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="461.25" y="276" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Servers</text>
+<text x="461.25" y="294" font-size="13" text-anchor="middle" fill="#59636e">Docker</text>
+<rect x="550" y="251" width="157.5" height="58" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="628.75" y="276" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Files</text>
+<text x="628.75" y="294" font-size="13" text-anchor="middle" fill="#59636e">the NAS</text>
+<rect x="382.5" y="331" width="325" height="58" rx="8" fill="none" stroke="#818b98" stroke-dasharray="4 4"/>
+<text x="545" y="356" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Storage</text>
+<text x="545" y="374" font-size="13" text-anchor="middle" fill="#59636e">no router: only Docker and the NAS</text>
+<text x="386.5" y="170" font-size="13" font-weight="600" fill="#59636e">Only inside the server</text>
+</svg>

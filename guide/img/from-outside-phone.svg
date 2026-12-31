@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="358" height="546" viewBox="0 0 358 546" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>You come in over a VPN: the DNS servers pass it on to what you may reach. Family and friends open a page at Cloudflare. cloudflared at home has opened a tunnel to it from inside and passes them on to the app. Both sit on a network of their own, and from there nothing reaches the rest of the house.</title>
+<rect x="0.5" y="1" width="357" height="170" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="0.5" y="233" width="357" height="312" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<path d="M266 94L266 113" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M92 94L92 264" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M266 269L266 163" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M92 327L92 346" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M266 327L266 346" fill="none" stroke="#818b98" stroke-width="1.5"/>
+<path d="M266 427L266 473" fill="none" stroke="#818b98" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="12" y="36" width="160" height="58" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="92" y="61" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">You</text>
+<text x="92" y="79" font-size="13" text-anchor="middle" fill="#59636e">from anywhere</text>
+<rect x="186" y="36" width="160" height="58" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="266" y="61" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Family, friends</text>
+<text x="266" y="79" font-size="13" text-anchor="middle" fill="#59636e">in a browser</text>
+<rect x="186" y="118" width="160" height="40" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="266" y="143" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Cloudflare</text>
+<path d="M266 118L261.8 110L270.2 110Z" fill="#818b98"/>
+<text x="16.5" y="24" font-size="13" font-weight="600" fill="#59636e">Outside</text>
+<rect x="12" y="269" width="160" height="58" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="92" y="294" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">DNS servers</text>
+<text x="92" y="312" font-size="13" text-anchor="middle" fill="#59636e">they pass it on</text>
+<rect x="186" y="269" width="160" height="58" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="266" y="294" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">cloudflared</text>
+<text x="266" y="312" font-size="13" text-anchor="middle" fill="#59636e">opens the tunnel</text>
+<rect x="12" y="351" width="160" height="76" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="92" y="384" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">What you</text>
+<text x="92" y="404" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">may reach</text>
+<rect x="186" y="351" width="160" height="76" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="266" y="376" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">The app</text>
+<text x="266" y="394" font-size="13" text-anchor="middle" fill="#59636e">on a network</text>
+<text x="266" y="412" font-size="13" text-anchor="middle" fill="#59636e">of its own</text>
+<rect x="186" y="473" width="160" height="60" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="266" y="498" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">The rest</text>
+<text x="266" y="518" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">of the house</text>
+<text x="16.5" y="256" font-size="13" font-weight="600" fill="#59636e">At home</text>
+<path d="M92 269L87.8 261L96.2 261Z" fill="#818b98"/>
+<text x="104" y="206" font-size="13" fill="#59636e">VPN</text>
+<path d="M266 158L270.2 166L261.8 166Z" fill="#818b98"/>
+<text x="254" y="198" font-size="13" text-anchor="end" fill="#59636e">tunnel, opened</text>
+<text x="254" y="214" font-size="13" text-anchor="end" fill="#59636e">from inside</text>
+<path d="M92 351L87.8 343L96.2 343Z" fill="#818b98"/>
+<path d="M266 351L261.8 343L270.2 343Z" fill="#818b98"/>
+<circle cx="266" cy="450" r="10.5" fill="#ffebe9" stroke="#ff8182"/><path d="M262 446L270 454M270 446L262 454" stroke="#d1242f" stroke-width="2" stroke-linecap="round"/>
+</svg>
