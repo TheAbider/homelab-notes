@@ -25,13 +25,13 @@
 <text x="100.501" y="222" font-size="13" fill="#9198a1">two AdGuard Homes</text>
 <rect x="46" y="249" width="300" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
 <text x="60" y="274" font-size="15" font-weight="600" fill="#f0f6fc">Docker</text>
-<text x="119.435" y="274" font-size="13" fill="#9198a1">all the apps</text>
+<text x="119.44" y="274" font-size="13" fill="#9198a1">all the apps</text>
 <rect x="46" y="327" width="300" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
 <text x="60" y="352" font-size="15" font-weight="600" fill="#f0f6fc">NAS</text>
 <text x="99.779" y="352" font-size="13" fill="#9198a1">TrueNAS</text>
 <rect x="46" y="405" width="300" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
 <text x="60" y="430" font-size="15" font-weight="600" fill="#f0f6fc">Backup server</text>
-<text x="169.444" y="430" font-size="13" fill="#9198a1">Veeam</text>
+<text x="169.436" y="430" font-size="13" fill="#9198a1">Veeam</text>
 <path d="M196 327L191.8 319L200.2 319Z" fill="#7d8590"/>
 <path d="M196 289L200.2 297L191.8 297Z" fill="#7d8590"/>
 <text x="208" y="313" font-size="13" fill="#9198a1">files</text>

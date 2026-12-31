@@ -18,6 +18,8 @@ Clients on the LAN come in through Docker's own rules and never meet UFW. A cont
 
 ### Close every published port except the ones on a list
 
+This is for Docker's iptables rules, which it uses unless you tell it otherwise (`docker info` says `Firewall Backend: iptables`). With the [nftables ones](https://docs.docker.com/engine/network/firewall-nftables/), still experimental in Docker 29, nothing goes through DOCKER-USER. The same rules then belong in a table of your own.
+
 This goes at the end of `/etc/ufw/after.rules`, with a line for each machine that needs a port. `ens192` is the network card, and `ctorigdstport` is the port as it was called, before Docker rewrote it.
 
 ```

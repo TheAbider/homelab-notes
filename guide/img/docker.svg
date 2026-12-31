@@ -13,7 +13,7 @@
 <text x="360" y="44" font-size="13" text-anchor="middle" fill="#59636e">photos.lab.example.com</text>
 <rect x="20" y="124" width="680" height="42" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
 <text x="34" y="150" font-size="15" font-weight="600" fill="#1f2328">Caddy, the reverse proxy</text>
-<text x="222.379" y="150" font-size="13" fill="#59636e">has the certificate and sorts by name</text>
+<text x="222.402" y="150" font-size="13" fill="#59636e">has the certificate and sorts by name</text>
 <path d="M360 124L355.8 116L364.2 116Z" fill="#818b98"/>
 <rect x="20" y="194" width="208" height="42" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="124" y="220" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Photos</text>

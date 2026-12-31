@@ -26,7 +26,9 @@ Jobs you've disabled are named, but don't count. A job that ends with a warning 
 4. Let it run every 30 minutes. In PowerShell 7, as administrator:
 
    ```powershell
-   $a = New-ScheduledTaskAction -Execute "$PSHOME\pwsh.exe" -Argument '-NoProfile -NonInteractive -ExecutionPolicy Bypass -File C:\VeeamScripts\veeam_kuma_push.ps1'
+   $script = 'C:\VeeamScripts\veeam_kuma_push.ps1'
+   $a = New-ScheduledTaskAction -Execute "$PSHOME\pwsh.exe" `
+       -Argument "-NoProfile -NonInteractive -ExecutionPolicy Bypass -File $script"
    $t = New-ScheduledTaskTrigger -Once -At (Get-Date) -RepetitionInterval (New-TimeSpan -Minutes 30)
    $p = New-ScheduledTaskPrincipal -UserId SYSTEM -LogonType ServiceAccount -RunLevel Highest
    $s = New-ScheduledTaskSettingsSet -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Minutes 10)

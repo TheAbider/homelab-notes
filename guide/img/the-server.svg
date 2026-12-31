@@ -12,13 +12,13 @@
 <text x="14.5" y="53" font-size="15" font-weight="600" fill="#1f2328">Network cards</text>
 <rect x="290" y="28" width="429.5" height="40" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="304" y="53" font-size="15" font-weight="600" fill="#1f2328">Firewall</text>
-<text x="367.45" y="53" font-size="13" fill="#59636e">a foot in every network but one</text>
+<text x="367.453" y="53" font-size="13" fill="#59636e">a foot in every network but one</text>
 <path d="M290 48L282 52.2L282 43.8Z" fill="#818b98"/>
 <rect x="0.5" y="78" width="200" height="40" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="14.5" y="103" font-size="15" font-weight="600" fill="#1f2328">UPS, on USB</text>
 <rect x="290" y="78" width="429.5" height="40" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="304" y="103" font-size="15" font-weight="600" fill="#1f2328">UPS software</text>
-<text x="408.539" y="103" font-size="13" fill="#59636e">hears when the power goes</text>
+<text x="408.541" y="103" font-size="13" fill="#59636e">hears when the power goes</text>
 <path d="M290 98L282 102.2L282 93.8Z" fill="#818b98"/>
 <rect x="0.5" y="128" width="200" height="40" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="14.5" y="153" font-size="15" font-weight="600" fill="#1f2328">First SSD</text>
@@ -36,7 +36,7 @@
 <text x="14.5" y="253" font-size="15" font-weight="600" fill="#1f2328">A disk for backups</text>
 <rect x="290" y="228" width="429.5" height="40" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="304" y="253" font-size="15" font-weight="600" fill="#1f2328">Backup server</text>
-<text x="413.444" y="253" font-size="13" fill="#59636e">shares nothing with what it saves</text>
+<text x="413.436" y="253" font-size="13" fill="#59636e">shares nothing with what it saves</text>
 <path d="M290 248L282 252.2L282 243.8Z" fill="#818b98"/>
 <rect x="0.5" y="278" width="200" height="40" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="14.5" y="303" font-size="15" font-weight="600" fill="#1f2328">Disk controller</text>
@@ -48,6 +48,6 @@
 <text x="14.5" y="353" font-size="15" font-weight="600" fill="#1f2328">Graphics card</text>
 <rect x="290" y="328" width="429.5" height="40" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="304" y="353" font-size="15" font-weight="600" fill="#1f2328">Docker</text>
-<text x="363.435" y="353" font-size="13" fill="#59636e">gets the whole card</text>
+<text x="363.44" y="353" font-size="13" fill="#59636e">gets the whole card</text>
 <path d="M290 348L282 352.2L282 343.8Z" fill="#818b98"/>
 </svg>
