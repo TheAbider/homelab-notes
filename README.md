@@ -1,8 +1,23 @@
 # Homelab notes
 
-What I've learned from running one big server at home: notes on things that took me hours to find out, a checklist for every machine, and the scripts I wouldn't want to be without.
+What I've learned from running one big server at home: how it all fits together, notes on things that took me hours to find out, a checklist for every machine, and the scripts I wouldn't want to be without.
 
 The server is an ESXi host. On it run pfSense, TrueNAS, a Docker VM with about 50 containers, UniFi, Veeam, and two DNS servers. A UPS shuts it all down when the power goes.
+
+## How it all fits together
+
+[The guide](guide/README.md) shows how one server does all of it, why I built it that way, and what you could use instead: Proxmox VE, OPNsense, Pi-hole and others. It has a page with a drawing for each part.
+
+- [The server](guide/the-server.md), and Proxmox VE instead of ESXi
+- [Networks and the firewall](guide/network.md), and OPNsense instead of pfSense
+- [DNS](guide/dns.md), with AdGuard Home or Pi-hole
+- [Files](guide/storage.md)
+- [Apps](guide/docker.md)
+- [The way in from outside](guide/from-outside.md)
+- [Watching it](guide/watching.md)
+- [Backups](guide/backups.md)
+- [Power](guide/power.md), and NUT instead of PowerPanel
+- [What runs by itself](guide/by-itself.md)
 
 ## Notes
 
