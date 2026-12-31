@@ -10,6 +10,8 @@ blocklists.json into AdGuardHome.yaml, then checks them on the running server. R
                            the allowlist lets through, the custom allow rules' domains and example.com are answered
                            normally. Any failure puts the saved YAML back and starts AdGuard Home again (exit 1).
                            After a success, the files of lists no longer used and AdGuard's *.old leftovers are deleted.
+                           It holds the lock of agh_autoupdate.sh meanwhile, because both stop and start AdGuard Home:
+                           while an update runs, it changes nothing and says so.
 
 The custom rules are the set's, then this host's own from /etc/agh-lists/local-rules (AGH_LOCAL), one per line, # for
 comments: rules for this host only, or ones you don't want in a repository.
@@ -17,9 +19,10 @@ Only four parts of the YAML change: filters, whitelist_filters, user_rules and f
 everything else stays as it is, byte for byte. A list already there keeps its id, so its file is reused; a new one gets
 a fresh id. The DNS gap is one stop and start, a second or two; a new list blocks from when AdGuard Home has downloaded it.
 Options: --set FILE (default: blocklists.json beside this file), --listen ADDRESS (default: the first bind host).
-AGH_YAML, AGH_DATA, AGH_BIN, AGH_STATE, LIST_WAIT and DNS_WAIT move the paths and the waits (the tests use them);
+AGH_YAML, AGH_DATA, AGH_BIN, AGH_STATE, AGH_LOCK, LIST_WAIT and DNS_WAIT move the paths and the waits (the tests use them);
 AGH_TEST lets --apply run without root, for the tests only.
 """
+import fcntl
 import json
 import os
 import re
@@ -33,6 +36,7 @@ DATA = os.environ.get('AGH_DATA', '/opt/AdGuardHome/data')
 BIN = os.environ.get('AGH_BIN', '/opt/AdGuardHome/AdGuardHome')
 STATE = os.environ.get('AGH_STATE', '/var/lib/agh-lists')
 LOCAL = os.environ.get('AGH_LOCAL', '/etc/agh-lists/local-rules')
+LOCK = os.environ.get('AGH_LOCK', '/var/lib/agh-autoupdate/lock')     # the updater's
 LIST_WAIT = int(os.environ.get('LIST_WAIT', '600'))
 DNS_WAIT = int(os.environ.get('DNS_WAIT', '60'))
 UNIT = 'AdGuardHome'
@@ -226,6 +230,18 @@ def differences(live, want):
 
 # --- the running server ----------------------------------------------------------------------------------------------
 
+def updater_kept_out():
+    """The updater's lock, held as long as the file given back is open; None on a host without the updater."""
+    if not os.path.isdir(os.path.dirname(LOCK)):
+        return None
+    f = open(LOCK, 'a')
+    try:
+        fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        stop('STOP: agh_autoupdate.sh is at work right now; nothing changed, run it again in a few minutes')
+    return f
+
+
 def dig(listen, name, tcp=False):
     """dig's answers for name (errors are not answers), or None when nothing answered."""
     cmd = ['dig', '+time=2', '+tries=1', f'@{listen}', name, 'A', '+short'] + (['+tcp'] if tcp else [])
@@ -317,7 +333,8 @@ def checks(listen, want, got):
         others = [v for k, v in blocked_by.items() if k != f['id']]
         mine = sorted(blocked_by[f['id']])
         canary = next((d for d in mine if not covered(d, allow, wild) and not any(covered(d, o) for o in others)), None)
-        if canary is None:
+        alone = canary is not None
+        if not alone:
             canary = next((d for d in mine if not covered(d, allow, wild)), None)
         if canary is None:
             notes.append(f'{f["name"]}: not tested, it has no plain rule (each one carries a modifier)')
@@ -325,6 +342,8 @@ def checks(listen, want, got):
         a = dig(listen, canary)
         if a != ['0.0.0.0']:
             bad.append(f'{f["name"]}: {canary} is answered {a}, not 0.0.0.0')
+        elif not alone:
+            notes.append(f'{f["name"]}: the other lists block all it has, so nothing shows whether it works itself')
     for f in want['whitelist_filters']:
         canary = next((d for d in sorted(got[f['id']][1]) if d not in user and any(d in v for v in blocked_by.values())), None)
         if canary is None:
@@ -367,6 +386,7 @@ def main():
     if not diff:
         log('apply: nothing to change')
         sys.exit(0)
+    lock = updater_kept_out()   # noqa: F841 (open until this run ends)
     if not systemctl('is-active', '--quiet', UNIT) or not wait_dns(listen, 5):
         stop(f'STOP: AdGuard Home is not answering on {listen} before the change; nothing changed')
     new_text = render(text, want)

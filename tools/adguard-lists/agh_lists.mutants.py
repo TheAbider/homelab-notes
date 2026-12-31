@@ -63,6 +63,11 @@ MUTANTS = [
     ('backup-readable', '    with open(os.open(before, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)',
      '    with open(os.open(before, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o644)', 'apply: the saved YAML is the one before, root only'),
     ('state-dir-open', '    os.chmod(STATE, 0o700)\n', '', 'apply: the saved YAML is the one before, root only'),
+    # the updater's lock
+    ('updater-ignored', "        stop('STOP: agh_autoupdate.sh is at work right now; nothing changed, run it again in a few minutes')", '        pass',
+     'the updater at work: STOP, nothing changed'),
+    ('lock-let-go', '    lock = updater_kept_out()   #', '    updater_kept_out()   #', 'apply: the updater is locked out while AdGuard Home is stopped'),
+    ('updater-required', "    if not os.path.isdir(os.path.dirname(LOCK)):\n        return None\n", '', 'a host without the updater: applied'),
     # the swap
     ('no-stop', "    systemctl('stop', UNIT)\n    if open(YAML", '    if open(YAML', 'apply: stop then start, once each'),
     ('yaml-change-unchecked', "    if open(YAML, encoding='utf-8').read() != text:", '    if False:',
@@ -86,6 +91,9 @@ MUTANTS = [
     ('exceptions-ignored', '            else:\n                allow.add(d)\n', '            else:\n                pass\n',
      'apply: no canary another list covers through a parent, none an exception allows'),
     ('blocked-means-anything', "        if a != ['0.0.0.0']:", '        if a is None:', 'list B not in force: ROLLED BACK, exit 1, says why'),
+    ('covered-list-not-said', "            notes.append(f'{f[\"name\"]}: the other lists block all it has", "            str(f'{f[\"name\"]}: the other lists block all it has",
+     'a list that the others cover: applied, with a note'),
+    ('covered-said-of-all', '        alone = canary is not None', '        alone = False', 'a list with a domain of its own: no such note'),
     ('allowlist-unchecked', "        if a is None or '0.0.0.0' in a:\n            bad.append(f'{f[\"name\"]}: {canary} is answered {a}, but this allowlist",
      "        if False:\n            bad.append(f'{f[\"name\"]}: {canary} is answered {a}, but this allowlist", 'the allowlist not in force: ROLLED BACK, exit 1, says why'),
     ('user-rules-unchecked', "    for d in sorted(user) + ['example.com']:", "    for d in ['example.com']:",
