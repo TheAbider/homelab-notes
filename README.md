@@ -46,7 +46,7 @@ Each note is a few sentences with a heading that says what it's about, so search
 
 ## Tools
 
-| | |
+| Tool | What it does |
 |---|---|
 | [adguard-lists](tools/adguard-lists) | one set of blocklists for all your AdGuard Homes, checked after every change |
 | [adguard-updater](tools/adguard-updater) | updates AdGuard Home and goes back by itself when DNS doesn't work afterwards |
@@ -57,7 +57,7 @@ Each note is a few sentences with a heading that says what it's about, so search
 | [truenas-smart](tools/truenas-smart) | runs the disks' self-tests on TrueNAS and tells you when a disk gets worse |
 | [veeam-to-kuma](tools/veeam-to-kuma) | tells Uptime Kuma how the backups went |
 
-I use all of them. Each comes with its test and with a list of deliberate mistakes that the test has to catch.
+I use all of them. Each comes with its test and with a list of deliberate mistakes that the test has to catch. `bash tools/test.sh` runs all the tests.
 
 ## Before you use any of it
 

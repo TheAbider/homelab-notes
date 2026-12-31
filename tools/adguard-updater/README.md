@@ -24,7 +24,7 @@ As root, from this folder. The address is the one your AdGuard Home listens on, 
 
 It installs a timer and finishes with a dry run. With two servers, give each its own day, and the more important one a longer wait.
 
-| Command | |
+| Command | What it does |
 |---|---|
 | `agh-autoupdate --check` | says what it would do, and whether the installed program is AdGuard's signed one |
 | `agh-autoupdate --to v1.1.0` | takes this release, also when it starts a new series or came out today |

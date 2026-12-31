@@ -35,7 +35,8 @@ One group, one bot, and one script that every other script calls. Then you turn 
 
 ```bash
 #!/bin/bash
-# tell TEXT: one line into the group chat, without a sound. TOKEN and CHAT come from a file only root can read.
+# tell TEXT: one line into the group chat, without a sound.
+# TOKEN and CHAT come from a file only root can read.
 . /etc/tell.conf
 curl -fsS -m 20 --retry 3 -K - --data-urlencode "text=$*" -d "chat_id=$CHAT" -d disable_notification=true \
   <<<"url = \"${API:-https://api.telegram.org}/bot$TOKEN/sendMessage\"" >/dev/null

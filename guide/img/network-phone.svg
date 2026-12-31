@@ -38,7 +38,7 @@
 <text x="86" y="552" font-size="13" text-anchor="middle" fill="#59636e">Docker</text>
 <rect x="169.5" y="509" width="147" height="58" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="243" y="534" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Files</text>
-<text x="243" y="552" font-size="13" text-anchor="middle" fill="#59636e">the NAS</text>
+<text x="243" y="552" font-size="13" text-anchor="middle" fill="#59636e">NAS, backup server</text>
 <rect x="12.5" y="589" width="304" height="58" rx="8" fill="none" stroke="#818b98" stroke-dasharray="4 4"/>
 <text x="164.5" y="614" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Storage</text>
 <text x="164.5" y="632" font-size="13" text-anchor="middle" fill="#59636e">no router: only Docker and the NAS</text>

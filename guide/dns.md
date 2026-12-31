@@ -157,8 +157,9 @@ On the page under Lists, or from a script. The first call signs in, the second o
 
 ```bash
 sid=$(curl -s http://localhost:8053/api/auth -d "{\"password\":\"$PIHOLE_PASSWORD\"}" | jq -r .session.sid)
+list=https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt
 curl -s "http://localhost:8053/api/lists?type=block" -H "sid: $sid" \
-  -d '{"address":"https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt","enabled":true,"groups":[0]}'
+  -d "{\"address\":\"$list\",\"enabled\":true,\"groups\":[0]}"
 docker compose exec pihole pihole -g
 ```
 

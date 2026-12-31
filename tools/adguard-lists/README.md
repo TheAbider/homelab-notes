@@ -17,6 +17,7 @@ Rules for one server only go into `/etc/agh-lists/local-rules` there, one per li
 
 - It needs Python 3 and `dig`, and AdGuard Home in `/opt/AdGuardHome` with its usual service. If AdGuard Home listens on all addresses, add `--listen` and one of them.
 - It writes four parts of `AdGuardHome.yaml`: the two kinds of lists, the custom rules, and how often lists are refreshed. Lists you've added on the web page and not in the file are taken out.
+- It reads `AdGuardHome.yaml` the way AdGuard Home writes it, indented by two spaces. If you've formatted yours differently, change any setting on the web page first. AdGuard Home then writes the file anew.
 - It's for lists with rules like `||example.com^`. A list made only of rules with a modifier gets a note that it couldn't be tested.
 - It expects blocked names to be answered with 0.0.0.0, which is AdGuard Home's default.
 - Large lists need memory. AdGuard Home takes 750 MB here with these five.

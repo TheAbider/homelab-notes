@@ -1,6 +1,6 @@
 # The way in from outside
 
-A VPN for me, a tunnel for the few apps other people use, and nothing else.
+A VPN for me, a tunnel for the few apps other people use, and a port forward only for what can't be a web page.
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/from-outside-phone-dark.svg">

@@ -36,6 +36,14 @@ It's one machine to buy, power, cool and back up, and its VMs talk to each other
 
 If your house can't be without internet for an hour, put the firewall on a small box of its own. Everything else on these pages stays the same.
 
+## What it can't do
+
+Two DNS servers help when one of them restarts or an update breaks it. They don't help when the server is off, because both are in it. It's the same with the backup server: its disk survives a mistake or a broken VM, but not a fire or a thief. That's what the copy outside the house is for.
+
+All containers share one VM and one kernel. If that VM hangs, every app is gone until it's back.
+
+The rules for DNS only catch what asks the usual way. An app that hides its questions in ordinary web traffic gets around them.
+
 ## The order to build it in
 
 1. The hypervisor, and a way to reach it that needs none of the rest: a cable, a fixed address, a password on paper.

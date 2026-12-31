@@ -17,7 +17,7 @@ One system to update and back up, one file that says what runs, and one graphics
 
 ### One compose file and one `.env`
 
-The compose file is in git. The passwords are in `.env`, which isn't. Moving an app or going back a version is one line and `docker compose up -d`.
+The compose file is in git. The passwords are in `.env`, and `.gitignore` names it, so it never gets there. Moving an app or going back a version is one line and `docker compose up -d`.
 
 ### Everything goes in through one door
 
@@ -91,7 +91,7 @@ When it gives up, systemd starts Docker again two seconds later, and it waits ag
 
 ### Most of them update themselves
 
-[Watchtower](https://github.com/nickfedor/watchtower) looks for new images early in the morning. Use a tag that stays within a big version, `postgres:17` and not `latest`, for everything that keeps data.
+[Watchtower](https://github.com/nickfedor/watchtower) looks for new images early in the morning. Use a tag that stays within a big version, `postgres:17` and not `latest`, for everything that keeps data. It also has [a few habits](../notes/docker.md#watchtower-the-nickfedor-fork) you should know before you trust it.
 
 ### What keeps data gets its own small script
 

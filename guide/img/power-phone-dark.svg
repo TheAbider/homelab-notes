@@ -12,16 +12,16 @@
 <text x="40" y="118" font-size="13" fill="#9198a1">Everything shuts down, one after the other.</text>
 <rect x="40" y="138" width="317.5" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
 <text x="54" y="163" font-size="15" font-weight="600" fill="#f0f6fc">Docker</text>
-<text x="113.435" y="163" font-size="13" fill="#9198a1">all the apps</text>
+<text x="113.44" y="163" font-size="13" fill="#9198a1">all the apps</text>
 <rect x="40" y="198" width="317.5" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
 <text x="54" y="223" font-size="15" font-weight="600" fill="#f0f6fc">NAS</text>
 <text x="93.779" y="223" font-size="13" fill="#9198a1">and the backup server</text>
 <rect x="40" y="258" width="317.5" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
 <text x="54" y="283" font-size="15" font-weight="600" fill="#f0f6fc">Firewall</text>
-<text x="117.45" y="283" font-size="13" fill="#9198a1">and both DNS servers</text>
+<text x="117.453" y="283" font-size="13" fill="#9198a1">and both DNS servers</text>
 <rect x="40" y="318" width="317.5" height="40" rx="8" fill="#151b23" stroke="#3d444d"/>
 <text x="54" y="343" font-size="15" font-weight="600" fill="#f0f6fc">The server</text>
-<text x="136.961" y="343" font-size="13" fill="#9198a1">with battery to spare</text>
+<text x="136.954" y="343" font-size="13" fill="#9198a1">with battery to spare</text>
 <path d="M198.8 198L194.6 190L203 190Z" fill="#7d8590"/>
 <path d="M198.8 258L194.6 250L203 250Z" fill="#7d8590"/>
 <path d="M198.8 318L194.6 310L203 310Z" fill="#7d8590"/>

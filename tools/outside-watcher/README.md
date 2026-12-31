@@ -26,7 +26,7 @@ You need a domain on Cloudflare, a Telegram bot that's in your group, and Node.
 
    ```sh
    key=$(openssl rand -hex 32)
-   echo "Authorization: Bearer $key" > beat-header        # this file goes to the sender, readable by root only
+   echo "Authorization: Bearer $key" > beat-header        # for the sender, readable by root only
    printf %s "$key" | sha256sum                           # this goes into BEAT_KEYS
    ```
 
