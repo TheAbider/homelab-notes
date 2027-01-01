@@ -4,26 +4,24 @@ It's a checklist, not a theory. A host or a service isn't ready until every line
 
 ## Linux hosts
 
-| Item | What | Why |
-|---|---|---|
-| `ssh.keys-only` | No password and no keyboard-interactive login | Nothing to guess |
-| `ssh.no-root` | No root login | Every action has a name on it |
-| `ssh.who` | `AllowUsers` names the account and the networks it may come from | A stolen key still needs the right network |
-| `ssh.no-forwarding` | `DisableForwarding yes` | A login can't become a tunnel into the rest of the house |
-| `accounts.root` | root has no password | One shared password less |
-| `firewall` | Closed for incoming by default, only listed ports open | One place to see what a host shows |
-| `firewall.docker` | Published ports filtered in `DOCKER-USER` | Docker goes around UFW |
-| `fail2ban` | A jail for sshd that reads the journal, with your own way in on the ignore list | One ban on your VPN router's address locks you out |
-| `kernel.sysctl` | See below | |
-| `apparmor` | On | The distribution's limits stay in place |
-| `updates.auto`, `.lists`, `.ran` | Security and stable updates daily, proven by the job's own stamps | "On" can mean that nothing gets installed for months |
-| `updates.reboot` | A restart at a quiet time when an update needs one | New kernels that never run don't help |
-| `updates.restart` | needrestart restarts services by itself | Patched libraries count right away |
-| `updates.outside-apt` | Everything installed another way has its own updater | apt only updates what apt installed |
-| `reboot.pending` | No restart waiting | |
-| `time` | Clock synchronized | Logs and certificates need it |
-| `metrics` | Node exporter, with updates and restarts in it | You see it before it's a problem |
-| `logs` | The machine's own journal goes to the central store, with an alert when it goes quiet | |
+- `ssh.keys-only`: No password and no keyboard-interactive login. Nothing to guess
+- `ssh.no-root`: No root login. Every action has a name on it
+- `ssh.who`: `AllowUsers` names the account and the networks it may come from. A stolen key still needs the right network
+- `ssh.no-forwarding`: `DisableForwarding yes`. A login can't become a tunnel into the rest of the house
+- `accounts.root`: root has no password. One shared password less
+- `firewall`: Closed for incoming by default, only listed ports open. One place to see what a host shows
+- `firewall.docker`: Published ports filtered in `DOCKER-USER`. Docker goes around UFW
+- `fail2ban`: A jail for sshd that reads the journal, with your own way in on the ignore list. One ban on your VPN router's address locks you out
+- `kernel.sysctl`: See below
+- `apparmor`: On. The distribution's limits stay in place
+- `updates.auto`, `.lists`, `.ran`: Security and stable updates daily, proven by the job's own stamps. "On" can mean that nothing gets installed for months
+- `updates.reboot`: A restart at a quiet time when an update needs one. New kernels that never run don't help
+- `updates.restart`: needrestart restarts services by itself. Patched libraries count right away
+- `updates.outside-apt`: Everything installed another way has its own updater. apt only updates what apt installed
+- `reboot.pending`: No restart waiting
+- `time`: Clock synchronized. Logs and certificates need it
+- `metrics`: Node exporter, with updates and restarts in it. You see it before it's a problem
+- `logs`: The machine's own journal goes to the central store, with an alert when it goes quiet
 
 An updater for something outside apt checks a signature or a checksum, keeps the old version, and puts it back if the new one fails. Here's [mine for AdGuard Home](tools/adguard-updater).
 

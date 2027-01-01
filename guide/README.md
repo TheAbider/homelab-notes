@@ -15,18 +15,16 @@ Every box inside the server is a virtual machine. The firewall stands between ev
 
 ## The parts
 
-| Part | What I use | Why | What else works |
-|---|---|---|---|
-| [The server](the-server.md) | VMware ESXi | I started with it, and a move touches every VM | Proxmox VE, which is where I'm headed |
-| [Networks and the firewall](network.md) | pfSense in a VM | it has done everything I've asked of it | OPNsense |
-| [DNS](dns.md) | two AdGuard Homes | one set of blocklists for every device, and one of them can restart | Pi-hole |
-| [Files](storage.md) | TrueNAS in a VM | ZFS, with a page to click on | ZFS on the host itself, plain Debian |
-| [Apps](docker.md) | one Debian VM with Docker | one file describes all of them | a container or a small VM per app |
-| [The way in from outside](from-outside.md) | Tailscale, and a Cloudflare Tunnel | neither needs an open port | WireGuard, a small rented server |
-| [Watching it](watching.md) | Prometheus, Loki, Grafana, Uptime Kuma | numbers, logs and "is it up" in one place | Beszel, Netdata, Gatus |
-| [Backups](backups.md) | Veeam | whole VMs, and single files out of them | Proxmox Backup Server, restic |
-| [Power](power.md) | a UPS with PowerPanel | it came with the UPS | NUT |
-| [What runs by itself](by-itself.md) | cron, systemd timers, small scripts | nobody has to remember anything | |
+- [The server](the-server.md): VMware ESXi, because I started with it and a move touches every VM. Also possible: Proxmox VE, which is where I'm headed
+- [Networks and the firewall](network.md): pfSense in a VM, because it has done everything I've asked of it. Also possible: OPNsense
+- [DNS](dns.md): two AdGuard Homes, because one set of blocklists covers every device and one of them can restart. Also possible: Pi-hole
+- [Files](storage.md): TrueNAS in a VM, because it's ZFS with a page to click on. Also possible: ZFS on the host itself, plain Debian
+- [Apps](docker.md): one Debian VM with Docker, because one file describes all of them. Also possible: a container or a small VM per app
+- [The way in from outside](from-outside.md): Tailscale, and a Cloudflare Tunnel, because neither needs an open port. Also possible: WireGuard, a small rented server
+- [Watching it](watching.md): Prometheus, Loki, Grafana, Uptime Kuma, because numbers, logs and "is it up" are in one place. Also possible: Beszel, Netdata, Gatus
+- [Backups](backups.md): Veeam, because it saves whole VMs and gives back single files out of them. Also possible: Proxmox Backup Server, restic
+- [Power](power.md): a UPS with PowerPanel, because it came with the UPS. Also possible: NUT
+- [What runs by itself](by-itself.md): cron, systemd timers, small scripts, so nobody has to remember anything
 
 Each page says how mine is built, why, and how you'd do the same with something else. Where I describe a program I don't run, the page says whether I tried it in a throwaway container or only know it from its documentation.
 
