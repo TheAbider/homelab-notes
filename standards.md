@@ -19,11 +19,13 @@ It's a checklist, not a theory. A host or a service isn't ready until every line
 | `updates.auto`, `.lists`, `.ran` | Security and stable updates daily, proven by the job's own stamps | "On" can mean that nothing gets installed for months |
 | `updates.reboot` | A restart at a quiet time when an update needs one | New kernels that never run don't help |
 | `updates.restart` | needrestart restarts services by itself | Patched libraries count right away |
-| `updates.outside-apt` | Everything installed another way has its own updater, which checks a signature or checksum, keeps the old version and puts it back if the new one fails ([mine for AdGuard Home](tools/adguard-updater)) | apt only updates what apt installed |
+| `updates.outside-apt` | Everything installed another way has its own updater | apt only updates what apt installed |
 | `reboot.pending` | No restart waiting | |
 | `time` | Clock synchronized | Logs and certificates need it |
 | `metrics` | Node exporter, with updates and restarts in it | You see it before it's a problem |
 | `logs` | The machine's own journal goes to the central store, with an alert when it goes quiet | |
+
+An updater for something outside apt checks a signature or a checksum, keeps the old version, and puts it back if the new one fails. Here's [mine for AdGuard Home](tools/adguard-updater).
 
 Two machines that do the same job never restart in the same night, and each one checks that the other answers before it goes down.
 
